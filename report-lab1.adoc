@@ -148,9 +148,13 @@ Build succeeded
 
 Структура папок и групп соответствует заданию: группы `Abstract_Hardware`, `Application`, `Common`, `FreeRtos` и подключённый файл `startupF411RE.cpp`.
 
+[#build-log]
+.Окно Build после сборки проекта: ошибок и предупреждений нет
+image::build-log.png[width=900]
+
 [NOTE]
 ====
-*Скриншоты.* Сюда нужно вставить два снимка экрана IAR: окно `Build` после нажатия `F7` (видно `0 errors, 0 warnings`) и окно `View ⇒ Registers` в момент, когда `GPIOA->ODR` равно `0x00000020`. Файлы положить в `images/` и заменить этот блок на `image::build-log.png[]` и `image::registers.png[]`.
+*Скриншот.* Осталось вставить окно `View ⇒ Registers` в момент, когда `GPIOA->ODR` равно `0x00000020` — файл `images/registers.png`.
 ====
 
 == Задание 2. Компиляция, отладка и загрузка в плату
