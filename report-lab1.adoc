@@ -152,10 +152,9 @@ Build succeeded
 .Окно Build после сборки проекта: ошибок и предупреждений нет
 image::build-log.png[width=900]
 
-[NOTE]
-====
-*Скриншот.* Осталось вставить окно `View ⇒ Registers` в момент, когда `GPIOA->ODR` равно `0x00000020` — файл `images/registers.png`.
-====
+[#registers-shot]
+.Окно Registers в момент, когда светодиод горит: ODR5 = 1
+image::registers.png[width=900]
 
 == Задание 2. Компиляция, отладка и загрузка в плату
 
