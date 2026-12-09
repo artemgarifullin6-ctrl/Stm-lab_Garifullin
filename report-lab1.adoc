@@ -295,7 +295,7 @@ __iar_program_start      0x800'0277   0x10  Code  Gb  startupF411RE.o [1]
 
 === Работа с Git
 
-Репозиторий с отчётом: https://github.com/artemgarifullin6-ctrl/Witch-doka-k-vashim-yslygam
+Репозиторий с отчётом: https://github.com/artemgarifullin6-ctrl/Stm-lab_Garifullin
 
 . Проект добавлен в локальный репозиторий Git и связан с удалённым.
 . Изменения зафиксированы и отправлены на GitHub.
@@ -307,7 +307,7 @@ __iar_program_start      0x800'0277   0x10  Code  Gb  startupF411RE.o [1]
 [source, bash]
 ----
 git init
-git remote add origin https://github.com/artemgarifullin6-ctrl/Witch-doka-k-vashim-yslygam.git
+git remote add origin https://github.com/artemgarifullin6-ctrl/Stm-lab_Garifullin.git
 ----
 
 Фиксация и отправка изменений:
